@@ -1,3 +1,23 @@
-# Problem
+# interface `Crawler`
 
-`Problem` 객체는 [백준 온라인 저지](https://www.acmicpc.net)의 문제 정보를 저장하기 위해 사용됩니다. 간단히 문제 번호를 입력하여 [acmicpc.net](https://www.acmicpc.net)으로부터 문제 정보를 다운로드 받을 수 있습니다. 
+```
+interface Crawler {
+	str get(String url);
+}
+```
+
+## Methods
+
+### `get()`
+
+`url`로 부터 HTML문서를 불러옵니다.
+
+REST api의 'GET' 메소드를 사용하며, 받아온 HTML은 문자열의 형태로 반환됩니다.
+
+#### Args:
+
+url: HTML문서를 불러올 url 주소입니다.
+
+#### Returns:
+
+HTML문서를 반환합니다.
