@@ -104,7 +104,31 @@ interface Problem {
 
 > 문제 정보를 주어진 경로에 저장합니다.
 >
-> 저장되는 형태는
+> 저장되는 형태는 다음과 같습니다.
+>
+> ```
+> path/
+> ├─ info.json
+> │  ├─ number
+> │  └─ title
+> │
+> ├─ rule.json
+> │  ├─ judge_method
+> │  ├─ time_limit
+> │  └─ memory_limit
+> │
+> ├─ document/
+> │  ├─ desc.html
+> │  ├─ input.html
+> │  ├─ output.html
+> │  └─ hint.html
+> │
+> └─ data/
+>    ├─ sample-1.in
+>    ├─ sample-1.out
+>    ├─ sample-2.in
+>    └─ sample-2.out
+> ```
 
 ##### Args:
 
