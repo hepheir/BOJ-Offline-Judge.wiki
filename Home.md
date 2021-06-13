@@ -143,7 +143,7 @@ interface Rule {
 		
 	SPECIAL_JUDGE = 2;
 
-	attribute int method;
+	attribute int judge_method;
 
 }
 ```
