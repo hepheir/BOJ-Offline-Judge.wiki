@@ -24,7 +24,7 @@ interface Crawler {
 
 
 
-### interface `HTMLElement`
+# interface `HTMLElement`
 
 ```
 interface HTMLElement {
@@ -34,19 +34,19 @@ interface HTMLElement {
 ```
 
 
-#### Properties
+## Properties
 
-##### `inner_HTML`
+### `inner_HTML`
 
 해당 HTML 요소 안의 내용입니다.
 
-#### Methods
+## Methods
 
-##### `to_markdown()`
+### `to_markdown()`
 
 해당 요소의 내용을 마크다운으로 변환하여 반환합니다.
 
-###### Returns:
+#### Returns:
 
 마크다운 문법으로 변환된 문서를 반환합니다.
 
