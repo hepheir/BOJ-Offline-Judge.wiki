@@ -8,7 +8,6 @@
 ### IDL Definition
 ```
 interface Document {
-    str title;
     HTMLElement desc;
     HTMLElement input;
     HTMLElement output;
@@ -76,6 +75,7 @@ interface Rule {
 ```
 interface Problem {
     readonly attribute int number;
+    readonly attribute str title;
     readonly attribute Document document;
     attribute Rule rule;
 
