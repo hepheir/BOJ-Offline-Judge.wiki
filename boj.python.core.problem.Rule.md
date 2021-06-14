@@ -1,8 +1,8 @@
-## interface `Rule`
+# interface `Rule`
 
 문제 풀이 규칙에 관련된 인터페이스입니다.
 
-### IDL Definition
+## IDL Definition
 
 ```
 interface Rule {
@@ -16,7 +16,7 @@ interface Rule {
 }
 ```
 
-### Definition Group `JudgeMethod`
+## Definition Group `JudgeMethod`
 
 채점 방식을 나타내기 위해 정의된 값 입니다.
 
@@ -30,18 +30,18 @@ interface Rule {
     > 스페셜 저지 채점 방식을 사용합니다.
     > 이 경우 준비된 별도의 채점기를 사용합니다. (아직은 미지원)
 
-### Properties
+## Properties
 
-#### `judge_method`
+### `judge_method`
 
 > 이 문제를 채점하는데 사용할 방법입니다.
 > 기본값은 `DEFAULT` 입니다.
 
-#### `time_limit`
+### `time_limit`
 
 > 이 문제에 주어진 시간 제한입니다. 단위는 '초'입니다.
 
-#### `memory_limit`
+### `memory_limit`
 
 > 이 문제에 주어진 메모리 제한입니다. 단위는 'MB'를 사용합니다.
 
