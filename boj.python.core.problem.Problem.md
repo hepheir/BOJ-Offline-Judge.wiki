@@ -4,17 +4,15 @@
 
 ## IDL Definition
 
-```
-interface Problem {
-    readonly attribute int number;
-    readonly attribute str title;
-    readonly attribute Document document;
-    attribute Rule rule;
+    interface Problem {
+        readonly attribute int number;
+        readonly attribute str title;
+        readonly attribute Document document;
+        attribute Rule rule;
 
-    None save(str path);
-    None load(str path);
-}
-```
+        None save(str path);
+        None load(str path);
+    }
 
 ## Properties
 
@@ -28,11 +26,11 @@ interface Problem {
 
 ### `document`
 
-> 백준 문제 페이지에서 얻을 수 있는 문제 설명이 기록된 `Document` 객체입니다.
+> 백준 문제 페이지에서 얻을 수 있는 문제 설명이 기록된 [`Document`][boj/Document] 객체입니다.
 
 ### `rule`
 
-> 이 문제의 채점에 필요한 정보를 담고있는 `Rule` 객체 입니다.
+> 이 문제의 채점에 필요한 정보를 담고있는 [`Rule`][boj/Rule] 객체 입니다.
 
 ## Methods
 
@@ -42,35 +40,31 @@ interface Problem {
 >
 > 저장되는 형태는 다음과 같습니다.
 >
-> ```
-> path/
-> ├─ info.json
-> │  ├─ number
-> │  └─ title
-> │
-> ├─ rule.json
-> │  ├─ judge_method
-> │  ├─ time_limit
-> │  └─ memory_limit
-> │
-> ├─ document/
-> │  ├─ desc.html
-> │  ├─ input.html
-> │  ├─ output.html
-> │  └─ hint.html
-> │
-> └─ data/
->    ├─ sample-1.in
->    ├─ sample-1.out
->    ├─ sample-2.in
->    └─ sample-2.out
-> ```
+>     path/
+>     ├─ info.json
+>     │  ├─ number
+>     │  └─ title
+>     │
+>     ├─ rule.json
+>     │  ├─ judge_method
+>     │  ├─ time_limit
+>     │  └─ memory_limit
+>     │
+>     ├─ document/
+>     │  ├─ desc.html
+>     │  ├─ input.html
+>     │  ├─ output.html
+>     │  └─ hint.html
+>     │
+>     └─ data/
+>        ├─ sample-1.in
+>        ├─ sample-1.out
+>        ├─ sample-2.in
+>        └─ sample-2.out
 
 #### Args:
 
-> *   path: 문제 정보를 저장할 경로입니다.
-
-
+> -   path: 문제 정보를 저장할 경로입니다.
 
 ### `load()`
 
@@ -81,4 +75,8 @@ interface Problem {
 
 #### Args:
 
-> *   path: 문제 정보를 불러올 경로입니다.
+> -   path: 문제 정보를 불러올 경로입니다.
+
+[boj/Document]: https://github.com/Hepheir/BOJ-Offline-Judge/wiki/boj.python.core.problem.Document
+
+[boj/Rule]: https://github.com/Hepheir/BOJ-Offline-Judge/wiki/boj.python.core.problem.Rule
